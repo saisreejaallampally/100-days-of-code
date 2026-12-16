@@ -1,0 +1,86 @@
+# s="aabbcdeef"
+# d={}
+# for ch in s:
+#     if ch in d:
+#         d[ch]+=1
+#     else:
+#         d[ch]=1
+# for ch in d:
+#     if d[ch]==1:
+#         print(ch)
+#         break
+
+
+# arr=[1,6,2,7,5,6,1]
+# n=len(arr)
+# k=3
+# wind_sum=sum(arr[:k])
+# max_sum=wind_sum
+# l=0
+# r=k-1
+# while(r<n-1):
+#     wind_sum=wind_sum-arr[l]
+#     l+=1
+#     r+=1
+#     wind_sum=wind_sum+arr[r]
+#     max_sum=max(wind_sum,max_sum)
+# print(max_sum)
+
+
+# arr=[5,2,9,7,3,1,2,8]
+# n=len(arr)
+# target=15
+# l=0
+# r=0
+# sum=0
+# maxlen=0
+# while(r<n):
+#     sum=sum+arr[r]
+#     while(sum>target):
+#         sum=sum-arr[l]
+#         l+=1
+#     if sum<=target:
+#         maxlen=max(maxlen,r-l+1)
+#     r+=1
+# print(maxlen)
+
+
+# s="pwwkew"
+# n=len(s)
+# l=0
+# r=0
+# a=set()
+# maxlen=0
+# while(r<n):
+#     if s[r] not in a:
+#         a.add(s[r])
+#         if r-l+1>maxlen:
+#             maxlen=r-l+1
+#             start=l
+#         r+=1
+#     else:
+#         a.remove(s[l])
+#         l+=1
+# print(s[start:start+maxlen])
+# print(maxlen)
+
+
+# arr = [2, 7, 11, 15]
+# target = 9
+# d={}
+# for i in arr:
+#     ele=target-i
+#     if ele in d:
+#         print(arr.index(i),arr.index(ele))
+#     else:
+#         d[i]=1
+        
+# arr=[2,7,6,9,5]
+# target=7
+# d={}
+# for i in range(len(arr)):
+#     ele=target-arr[i]
+#     if ele in d:
+#         print(i,d[ele])
+#     else:
+#         d[arr[i]]=i
