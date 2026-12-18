@@ -84,3 +84,43 @@
 #         print(i,d[ele])
 #     else:
 #         d[arr[i]]=i
+
+
+# arr = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
+# maxsum=arr[0]
+# for i in range(len(arr)):
+#     currsum=0
+#     for j in range(i,len(arr)):
+#        currsum+=arr[j]
+#        if currsum>maxsum:
+#            maxsum=currsum
+# print(maxsum)
+
+
+# arr = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
+# currsum=arr[0]
+# maxsum=arr[0]
+# for i in range(1,len(arr)):
+#        currsum=max(currsum+arr[i],arr[i])
+#        if currsum>maxsum:
+#            maxsum=currsum
+# print(maxsum)
+
+arr=[-5,1,2,-3,9,-6,2,-7]
+currsum=arr[0]
+maxsum=arr[0]
+start=0
+end=0
+temp_start=0
+for i in range(1,len(arr)):
+    if arr[i]>currsum+arr[i]:
+        currsum=arr[i]
+        temp_start=i
+    else:
+        currsum=currsum+arr[i]
+    if currsum>maxsum:
+        maxsum=currsum
+        start=temp_start
+        end=i
+print(maxsum)
+print(arr[start:end+1])
