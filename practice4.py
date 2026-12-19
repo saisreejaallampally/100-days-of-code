@@ -106,21 +106,68 @@
 #            maxsum=currsum
 # print(maxsum)
 
-arr=[-5,1,2,-3,9,-6,2,-7]
-currsum=arr[0]
-maxsum=arr[0]
-start=0
-end=0
-temp_start=0
-for i in range(1,len(arr)):
-    if arr[i]>currsum+arr[i]:
-        currsum=arr[i]
-        temp_start=i
-    else:
-        currsum=currsum+arr[i]
-    if currsum>maxsum:
-        maxsum=currsum
-        start=temp_start
-        end=i
-print(maxsum)
-print(arr[start:end+1])
+# arr=[-5,1,2,-3,9,-6,2,-7]
+# currsum=arr[0]
+# maxsum=arr[0]
+# start=0
+# end=0
+# temp_start=0
+# for i in range(1,len(arr)):
+#     if arr[i]>currsum+arr[i]:
+#         currsum=arr[i]
+#         temp_start=i
+#     else:
+#         currsum=currsum+arr[i]
+#     if currsum>maxsum:
+#         maxsum=currsum
+#         start=temp_start
+#         end=i
+# print(maxsum)
+# print(arr[start:end+1])
+
+
+# def greet():
+#     print("hello world")
+# greet()
+
+# def welcome():
+#     print("welcome to python programming")
+# welcome()
+
+# def square():
+#     x=int(input())
+#     sq=0
+#     for i in range(x):
+#         sq+=x
+#     print(sq)
+# square()
+
+# def square():
+#     x=int(input())
+#     sq=x*x
+#     return sq
+# res=square()
+# print(res)
+
+# def addition(a,b):
+#     sum=a+b
+#     return sum
+# res=addition(2,3)
+# print(res)
+
+# def addition(a,b):
+#     print(a+b)
+# addition(2,4)
+
+# def multiply(a,b):
+#     product=a*b
+#     return product
+# res=multiply(2,4)
+# print(res)
+
+def details(name,age,course):
+    print("name",":",name)
+    print("age",":",age)
+    print("course",":",course)
+details("sai",21,"csm")
+details(name="sai",course="csm",age=21)
