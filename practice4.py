@@ -165,9 +165,76 @@
 # res=multiply(2,4)
 # print(res)
 
-def details(name,age,course):
-    print("name",":",name)
-    print("age",":",age)
-    print("course",":",course)
-details("sai",21,"csm")
-details(name="sai",course="csm",age=21)
+# def details(name,age,course):
+#     print("name",":",name)
+#     print("age",":",age)
+#     print("course",":",course)
+# details("sai",21,"csm")
+# details(name="sai",course="csm",age=21)
+
+# def details(name,salary=50000):
+#     print("name",":",name)
+#     print("salary",":",salary)
+# details("sai",60000)
+# details("sreeja")
+
+# def calculate_bill(price,quantity=1):
+#     print("total bill :",price*quantity)
+# calculate_bill(500,3)
+# calculate_bill(200)
+
+# def calculate_bill(price,quantity=1):
+#     total_bill=price*quantity
+#     return total_bill
+# res1=calculate_bill(500,3)
+# res2=calculate_bill(200)
+# print(res1,res2)
+
+# def analyze_marks(marks):
+#     total=sum(marks)
+#     average=total/len(marks)
+#     highest=max(marks)
+#     lowest=min(marks)
+#     passed=0
+#     for i in marks:
+#         if i>40:
+#             passed+=1
+#     return total,average,highest,lowest,passed
+# res=analyze_marks([85, 32, 76, 90, 25, 60, 45])
+# print(res)
+
+# def second_largest(arr):
+#     max=arr[0]
+#     sec_max=arr[0]
+#     for i in arr:
+#         if i>max:
+#             sec_max=max
+#             max=i
+#         elif i>sec_max and i!=max:
+#             sec_max=i
+#     return "second max is",sec_max
+# res=second_largest([10, 5, 20, 8, 20, 15])
+# print(res)
+
+# balance=5000
+# def update_balance():
+#     global balance
+#     balance=balance+2000
+#     return balance
+# print(update_balance())
+# print(update_balance())
+
+
+# square=lambda x:x*x
+# print(square(5))
+
+# multiply=lambda a,b:a*b
+# print(multiply(2,3))
+
+# largest=lambda a,b:max(a,b)
+# print(largest(4,5))
+
+# largest=lambda a,b:a if a>b else b
+# print(largest(9,8))
+
+negorpos=lambda num:"pos" if num>0 "neg" elif num<0 else "zero"
