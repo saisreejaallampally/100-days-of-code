@@ -237,4 +237,36 @@
 # largest=lambda a,b:a if a>b else b
 # print(largest(9,8))
 
-negorpos=lambda num:"pos" if num>0 "neg" elif num<0 else "zero"
+# negorpos=lambda num:"pos" if num>0 "neg" elif num<0 else "zero"
+
+# negpos=lambda x:"pos" if x>0 else("neg" if x<0 else "zero")
+# print(negpos(0))
+
+# divisible=lambda x:"divisible" if x%3==0 and x%5==0 else("only by 3" if x%3==0 else ("only by 5" if x%5==0 else "not divisible"))
+# print(divisible(50))
+
+# nums=[5,2,9,4,3]
+# squares=list(map(lambda x:x*x,nums))
+# print(squares)
+
+# def factorial(n):
+#     if n==0 or n==1:
+#         return 1
+#     else:
+#         return n*factorial(n-1)
+# print(factorial(5))
+
+# def sum(n):
+#     if n==0 or n==1:
+#         return n
+#     else:
+#         return n+sum(n-1)
+# print(sum(5))
+
+def fibonacci(n):
+    if n==0 or n==1:
+        return n
+    else:
+        return fibonacci(n-1)+fibonacci(n-1)
+for i in range(8):
+    print(fibonacci(i),end=" ")
