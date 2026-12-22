@@ -263,10 +263,57 @@
 #         return n+sum(n-1)
 # print(sum(5))
 
-def fibonacci(n):
-    if n==0 or n==1:
-        return n
-    else:
-        return fibonacci(n-1)+fibonacci(n-1)
-for i in range(8):
-    print(fibonacci(i),end=" ")
+# def fibonacci(n):
+#     if n==0 or n==1:
+#         return n
+#     else:
+#         return fibonacci(n-1)+fibonacci(n-1)
+# for i in range(8):
+#     print(fibonacci(i),end=" ")
+
+# def fibonacci(n):
+#     if n==0 or n==1:
+#         return n
+#     else:
+#         return fibonacci(n-1)+fibonacci(n-2)
+# for i in range(6):
+#     print(fibonacci(i),end=" ")
+
+# def sumofdigits(n):
+#     if n<10:
+#         return n
+#     else:
+#         return n%10+sumofdigits((n//10))
+# print(sumofdigits(1234))
+
+# def reverse(n):
+#     if n<10:
+#         return n
+#     else:
+#         return str(n%10)+str(reverse(n//10))
+# print(reverse(8746))
+
+# def rev(n,result=0):
+#     if n==0:
+#         return result
+#     else:
+#         return rev(n//10,result*10 + n%10)
+# print(rev(1234))
+
+# def count(n):
+#     if n<10:
+#         return 1
+#     else:
+#         return 1+count(n//10)
+    
+# print(count(1234))
+
+# def palindromecheck(n,original,rev=0):
+#     if n==0:
+#         return n==original
+#     else:
+#         return palindromecheck(n//10,original,rev*10+n%10)
+# if palindromecheck(1234,1234):
+#     print("yes")
+# else:
+#     print("no")
