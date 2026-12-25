@@ -142,14 +142,120 @@
 # s1=Student("Sreeja",21)
 # s1.details()
 
-class Father():
-    def vehicle(self):
-        print("Car")
-class Mother():
-    def hobby(self):
-        print("Singing")
-class Child(Father,Mother):
-    pass
-c1=Child()
-c1.vehicle()
-c1.hobby()
+# class Father():
+#     def vehicle(self):
+#         print("Car")
+# class Mother():
+#     def hobby(self):
+#         print("Singing")
+# class Child(Father,Mother):
+#     pass
+# c1=Child()
+# c1.vehicle()
+# c1.hobby()
+
+# class Animal():
+#     def sound(self):
+#         print("Barking")
+# class Dog(Animal):
+#     def sound(self):
+#         super().sound()
+#         print("Barking")
+# d1=Dog()
+# d1.sound()
+
+# class Person():
+#     def details(self):
+#         print("I am a person")
+# class Student(Person):
+#     def study(self):
+#         super().details()
+#         print("I study")
+# class Teacher(Person):
+#     def teach(self):
+#         super().details()
+#         print("I teach")
+# s1=Student()
+# s1.study()
+# t1=Teacher()
+# t1.teach()
+
+# class Animal():
+#     def eat(self):
+#         print("Eating")
+# class Dog(Animal):
+#     def bark(self):
+#         super().eat()
+#         print("Barking")
+# class Puppy(Dog):
+#     def weep(self):
+#         super().bark()
+#         print("Weeping")
+# p1=Puppy()
+# p1.eat()
+# p1.bark()
+# p1.weep()
+
+# class Person():
+#     def details(self):
+#         print("I a a person")
+# class Student(Person):
+#     def study(self):
+#         print("Studying")
+# class Employee(Person):
+#     def work(self):
+#         print("Working")
+# class Intern(Student,Employee):
+#     pass
+# i1=Intern()
+# i1.details()
+# i1.study()
+# i1.work()
+
+# class Employee():
+#     def __init__(self,name,salary):
+#         self.name=name
+#         self.salary=salary
+#     def display(self):
+#         print(self.name,self.salary)
+# class Manager(Employee):
+#     def __init__(self,name,salary,department):
+#         self.department=department
+#         super().__init__(name,salary)
+#     def show_details(self):
+#         print(self.name,self.salary,self.department)
+# m1=Manager("sreeja",60000,"developing")
+# m1.show_details()
+# m1.display()
+        
+# class Person():
+#     def __init__(self,name):
+#         self.name=name
+# class Student(Person):
+#     def __init__(self,name,course):
+#         super().__init__(name)
+#         self.course=course   
+# class Employee(Person):
+#     def __init__(self,name,course,salary):
+#         super().__init__(name,course)
+#         self.salary=salary
+# class Intern(Student,Employee):
+#     def __init__(self,name,course,salary):
+#         Person.__init__(self, name)
+#         self.course = course
+#         self.salary = salary
+#     def details(self):
+#         print(self.name,self.course,self.salary)
+# i1=Intern("Sreeja","CSM",60000)
+# i1.details()
+
+class Car():
+    def start(self):
+        print("Car starts with a key")
+class Bike():
+    def start(self):
+        print("Bike starts with a button")
+c1=Car()
+b1=Bike()
+c1.start()
+b1.start()
