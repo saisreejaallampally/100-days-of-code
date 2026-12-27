@@ -249,13 +249,23 @@
 # i1=Intern("Sreeja","CSM",60000)
 # i1.details()
 
-class Car():
-    def start(self):
-        print("Car starts with a key")
-class Bike():
-    def start(self):
-        print("Bike starts with a button")
-c1=Car()
-b1=Bike()
-c1.start()
-b1.start()
+# class Car():
+#     def start(self):
+#         print("Car starts with a key")
+# class Bike():
+#     def start(self):
+#         print("Bike starts with a button")
+# c1=Car()
+# b1=Bike()
+# c1.start()
+# b1.start()
+
+
+# class Calculator:
+#     def add(self, a, b, c=0):
+#         print(a+b+c)
+
+# c1 = Calculator()
+# c1.add(10, 20)
+
+
